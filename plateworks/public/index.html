@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlateWorks | Gym equipment for home and commercial gyms</title>
+  <meta name="description" content="Dumbbells, barbells, racks, cardio machines and accessories. Weights shown in kg or lb.">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#/" aria-label="PlateWorks home">
+      <svg viewBox="0 0 40 24" width="34" height="20" aria-hidden="true"><rect x="0" y="9" width="40" height="6" rx="3" fill="currentColor"/><rect x="5" y="2" width="6" height="20" rx="2" fill="var(--accent)"/><rect x="29" y="2" width="6" height="20" rx="2" fill="var(--accent)"/></svg>
+      <span>PlateWorks</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#/shop" data-r="shop">Shop</a>
+      <a href="#/diet" data-r="diet">Diet planner</a>
+      <a href="#/calendar" data-r="calendar">Gym calendar</a>
+      <a href="#/orders" data-r="orders">Orders</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Weight unit">
+        <button data-unit="kg" aria-pressed="true">kg</button>
+        <button data-unit="lb" aria-pressed="false">lb</button>
+      </div>
+      <button class="icon" id="themeBtn" aria-label="Switch dark mode" title="Dark mode">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="icon cartlink" href="#/cart" aria-label="Cart">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H6"/></svg>
+        <b id="cartCount" hidden>0</b>
+      </a>
+      <a class="btn small" id="authBtn" href="#/login">Log in</a>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="foot">
+    <div><strong>PlateWorks</strong><p>Gym equipment for home and commercial gyms. Free delivery above ₹5,000.</p></div>
+    <div><p>Demo login: demo@plateworks.in / demo1234</p><p>Coupons: FIT10 (10% off), NEWLIFT (5% off)</p></div>
+  </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
